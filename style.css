@@ -1,0 +1,38 @@
+h1 {
+font-size: 70px;
+color: black;
+    border: 3px solid black;
+    padding: 10px;
+    display: inline-block;
+}
+
+h2 {
+    font-size: 30px;
+    color: black;
+    text-decoration: underline;
+    margin-bottom: 0;
+}
+
+li{
+font-size: 30px;
+color:green 
+}
+
+.penguin-info {
+    display: flex;
+    align-items: flex-start;
+    gap: 80px;
+}
+
+.food-list ul {
+    margin-top: 5px;
+}
+
+.penguin-info img {
+    width: 150px;
+    height: auto;
+}
+
+body{
+background-color:beige;
+}
